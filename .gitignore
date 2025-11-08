@@ -1,0 +1,10 @@
+# Python & local environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/
+
+# Local helper script (never commit to GitHub)
+push_to_github.sh
