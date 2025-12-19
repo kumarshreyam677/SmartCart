@@ -1,0 +1,5 @@
+Algorithm,Clusters_Found,Noise_Points,Silhouette_Score,Davies_Bouldin_Index,Calinski_Harabasz
+KMeans,4,0,0.2333,1.646,973.78
+Agglomerative_Ward,4,0,0.2332,1.6465,973.48
+GaussianMixture,4,0,0.2332,1.6463,973.32
+DBSCAN,1,28,,,
